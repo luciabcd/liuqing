@@ -1,3 +1,4 @@
+
 ---
 permalink: /
 title: ""
@@ -19,21 +20,17 @@ redirect_from:
 
 # 👋🏻 About Me
 
-Hello! I am **Qing Liu (刘庆)**, an M.S. student in Artificial Intelligence at the **Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS)**. I received my bachelor's degree in Data Science and Big Data Technology from **Beijing Sport University**.
+Hello! I am **Qing Liu (刘庆)**, currently pursuing an M.S. degree in Artificial Intelligence at the **Hangzhou Institute for Advanced Study, University of Chinese Academy of Sciences (UCAS)**, under the supervision of [**Professor Ou Wu**](https://www.scholat.com/wuou). I received my bachelor's degree in Data Science and Big Data Technology from **Beijing Sport University**.
 
-My research interests include **LLM post-training, knowledge editing, and efficient inference**. I focus on improving the effectiveness, reliability, and efficiency of large language models through data-centric fine-tuning, knowledge editing, and inference optimization.
+My research interests include **LLM post-training, knowledge editing, and efficient inference**. I focus on improving the learning capabilities, knowledge updating capabilities, and inference efficiency of large language models through data-centric fine-tuning, knowledge editing, and inference optimization. My research has been published in **NeurIPS, ACL, EMNLP, and Neurocomputing**.
 
-My research has been published at **NeurIPS, ACL, EMNLP, and Neurocomputing**.
+I am currently seeking **internship opportunities in LLM algorithms** and aspire to pursue a career in **algorithm research and engineering**, particularly in large language models and related areas. I welcome opportunities for academic and industry collaboration. Please feel free to contact me via email:
 
-I am currently seeking **internship opportunities in LLM algorithms** and future opportunities in algorithm engineering. Please feel free to contact me via email ([liuqing25@mails.ucas.ac.cn](mailto:liuqing25@mails.ucas.ac.cn)).
+- [liuqing25@mails.ucas.ac.cn](mailto:liuqing25@mails.ucas.ac.cn)
+- [wonderfullucia12138@gmail.com](mailto:wonderfullucia12138@gmail.com)
 
 [Google Scholar](https://scholar.google.com/citations?user=Yzqz7woAAAAJ&hl=zh-CN) · [GitHub](https://github.com/luciabcd)
 
-# 🔬 Research Interests
-
-- **LLM Post-training:** Data-centric fine-tuning, sample weighting, and adaptation-stability trade-offs.
-- **Knowledge Editing:** Reliable model editing under conflicting and inconsistent knowledge.
-- **Efficient Inference:** Memory-efficient LLM inference and KV cache optimization.
 
 # 🔥 News
 
@@ -43,11 +40,15 @@ I am currently seeking **internship opportunities in LLM algorithms** and future
 - *2026*: 🎉 **"R²Edit: Mastering Relation Replacement Editing via Target-Smoothed Forgetting and Self-Paced Learning"** was accepted at **EMNLP 2026**.
 - *2025*: 🎉 Published the first-author paper **"Low-rank tensor recovery via jointing the non-convex regularization and deep prior"** in **Neurocomputing**.
 
+
 # 📝 Publications
 
 <div class='paper-box'>
 <div class='paper-box-image'>
+<div>
+<div class="badge">NeurIPS 2026</div>
 <img src='images/drive.png' alt="DRIVE framework" width="100%">
+</div>
 </div>
 <div class='paper-box-text' markdown="1">
 
@@ -65,7 +66,10 @@ I am currently seeking **internship opportunities in LLM algorithms** and future
 
 <div class='paper-box'>
 <div class='paper-box-image'>
+<div>
+<div class="badge">EMNLP 2026</div>
 <img src='images/alphatoken.png' alt="AlphaToken framework" width="100%">
+</div>
 </div>
 <div class='paper-box-text' markdown="1">
 
@@ -84,7 +88,10 @@ I am currently seeking **internship opportunities in LLM algorithms** and future
 
 <div class='paper-box'>
 <div class='paper-box-image'>
+<div>
+<div class="badge">ACL 2026</div>
 <img src='images/alphaedit.png' alt="AlphaEdit+ framework" width="100%">
+</div>
 </div>
 <div class='paper-box-text' markdown="1">
 
@@ -102,7 +109,10 @@ I am currently seeking **internship opportunities in LLM algorithms** and future
 
 <div class='paper-box'>
 <div class='paper-box-image'>
+<div>
+<div class="badge">EMNLP 2026</div>
 <img src='images/r2-edit.png' alt="R2Edit framework" width="100%">
+</div>
 </div>
 <div class='paper-box-text' markdown="1">
 
